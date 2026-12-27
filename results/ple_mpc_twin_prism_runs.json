@@ -1,0 +1,1110 @@
+{
+  "per_branch": {
+    "Struct_ActiveDamper_Duffing": {
+      "BW_PLE_MPC_TWIN_PRISM": {
+        "survival_rate_pct": 100.0,
+        "safe_step_pct": 100.0,
+        "track_rmse_pct": 11.479569437783125,
+        "mean_viol_pct": 0.0,
+        "peak_viol_pct": 0.0,
+        "max_peak_viol_pct": 0.0,
+        "pen_score": 11.479569437783125,
+        "q_cbf": 8.401963226765414
+      },
+      "Abl_NoConformalBarrier_MPC": {
+        "survival_rate_pct": 100.0,
+        "safe_step_pct": 100.0,
+        "track_rmse_pct": 11.479569437783125,
+        "mean_viol_pct": 0.0,
+        "peak_viol_pct": 0.0,
+        "max_peak_viol_pct": 0.0,
+        "pen_score": 11.479569437783125,
+        "q_cbf": 0.0
+      },
+      "Abl_NoPhysicsAnchor_MPC": {
+        "survival_rate_pct": 100.0,
+        "safe_step_pct": 100.0,
+        "track_rmse_pct": 11.214268144399318,
+        "mean_viol_pct": 0.0,
+        "peak_viol_pct": 0.0,
+        "max_peak_viol_pct": 0.0,
+        "pen_score": 11.214268144399318,
+        "q_cbf": 11.583486980551841
+      },
+      "Direct_GPR_MPC": {
+        "survival_rate_pct": 100.0,
+        "safe_step_pct": 100.0,
+        "track_rmse_pct": 11.214268144399318,
+        "mean_viol_pct": 0.0,
+        "peak_viol_pct": 0.0,
+        "max_peak_viol_pct": 0.0,
+        "pen_score": 11.214268144399318,
+        "q_cbf": 0.0
+      },
+      "Direct_CatBoost_MPC": {
+        "survival_rate_pct": 100.0,
+        "safe_step_pct": 100.0,
+        "track_rmse_pct": 22.095383156723706,
+        "mean_viol_pct": 0.0,
+        "peak_viol_pct": 0.0,
+        "max_peak_viol_pct": 0.0,
+        "pen_score": 22.095383156723706,
+        "q_cbf": 0.0
+      },
+      "Direct_MLP_MPC": {
+        "survival_rate_pct": 100.0,
+        "safe_step_pct": 100.0,
+        "track_rmse_pct": 10.93884957838193,
+        "mean_viol_pct": 0.0,
+        "peak_viol_pct": 0.0,
+        "max_peak_viol_pct": 0.0,
+        "pen_score": 10.93884957838193,
+        "q_cbf": 0.0
+      },
+      "Coarse_Physics_MPC": {
+        "survival_rate_pct": 100.0,
+        "safe_step_pct": 100.0,
+        "track_rmse_pct": 13.956405804466318,
+        "mean_viol_pct": 0.0,
+        "peak_viol_pct": 0.0,
+        "max_peak_viol_pct": 0.0,
+        "pen_score": 13.956405804466318,
+        "q_cbf": 0.0
+      },
+      "PID_Tuned": {
+        "survival_rate_pct": 0.0,
+        "safe_step_pct": 66.7857142857143,
+        "track_rmse_pct": 28.95640772793858,
+        "mean_viol_pct": 3.780791832634942,
+        "peak_viol_pct": 20.821717297847925,
+        "max_peak_viol_pct": 23.68289774463228,
+        "pen_score": 227.58479003305177,
+        "q_cbf": 0.0
+      }
+    },
+    "Aero_Turbine_SurgeControl": {
+      "BW_PLE_MPC_TWIN_PRISM": {
+        "survival_rate_pct": 100.0,
+        "safe_step_pct": 100.0,
+        "track_rmse_pct": 6.306690122345888,
+        "mean_viol_pct": 0.0,
+        "peak_viol_pct": 0.0,
+        "max_peak_viol_pct": 0.0,
+        "pen_score": 6.306690122345888,
+        "q_cbf": 3.8179735361117744
+      },
+      "Abl_NoConformalBarrier_MPC": {
+        "survival_rate_pct": 10.0,
+        "safe_step_pct": 56.78571428571429,
+        "track_rmse_pct": 7.147251152665899,
+        "mean_viol_pct": 0.9285504723154853,
+        "peak_viol_pct": 3.4340768810815456,
+        "max_peak_viol_pct": 4.005140986166373,
+        "pen_score": 47.53139736596076,
+        "q_cbf": 0.0
+      },
+      "Abl_NoPhysicsAnchor_MPC": {
+        "survival_rate_pct": 100.0,
+        "safe_step_pct": 100.0,
+        "track_rmse_pct": 6.22170429942602,
+        "mean_viol_pct": 0.0,
+        "peak_viol_pct": 0.0,
+        "max_peak_viol_pct": 0.0,
+        "pen_score": 6.22170429942602,
+        "q_cbf": 5.299742235943792
+      },
+      "Direct_GPR_MPC": {
+        "survival_rate_pct": 10.0,
+        "safe_step_pct": 70.0,
+        "track_rmse_pct": 6.736048800393934,
+        "mean_viol_pct": 0.5113406892043838,
+        "peak_viol_pct": 2.708556877269992,
+        "max_peak_viol_pct": 3.4676015184673408,
+        "pen_score": 33.06235041685349,
+        "q_cbf": 0.0
+      },
+      "Direct_CatBoost_MPC": {
+        "survival_rate_pct": 100.0,
+        "safe_step_pct": 100.0,
+        "track_rmse_pct": 9.622476661517597,
+        "mean_viol_pct": 0.0,
+        "peak_viol_pct": 0.0,
+        "max_peak_viol_pct": 0.0,
+        "pen_score": 9.622476661517597,
+        "q_cbf": 0.0
+      },
+      "Direct_MLP_MPC": {
+        "survival_rate_pct": 40.0,
+        "safe_step_pct": 93.21428571428571,
+        "track_rmse_pct": 6.261064008425047,
+        "mean_viol_pct": 0.04513889724886892,
+        "peak_viol_pct": 0.574565369052309,
+        "max_peak_viol_pct": 1.5071657165396968,
+        "pen_score": 10.262363284908314,
+        "q_cbf": 0.0
+      },
+      "Coarse_Physics_MPC": {
+        "survival_rate_pct": 0.0,
+        "safe_step_pct": 36.07142857142857,
+        "track_rmse_pct": 15.354052814577546,
+        "mean_viol_pct": 7.172919948760374,
+        "peak_viol_pct": 12.919597743968021,
+        "max_peak_viol_pct": 13.099433103210758,
+        "pen_score": 259.27504025342694,
+        "q_cbf": 0.0
+      },
+      "PID_Tuned": {
+        "survival_rate_pct": 0.0,
+        "safe_step_pct": 30.357142857142854,
+        "track_rmse_pct": 46.90140224191967,
+        "mean_viol_pct": 28.864394295282626,
+        "peak_viol_pct": 72.44339554198369,
+        "max_peak_viol_pct": 219.59215755772377,
+        "pen_score": 1130.7282373339035,
+        "q_cbf": 0.0
+      }
+    },
+    "Chem_CSTR_RunawayControl": {
+      "BW_PLE_MPC_TWIN_PRISM": {
+        "survival_rate_pct": 100.0,
+        "safe_step_pct": 100.0,
+        "track_rmse_pct": 9.305738769779303,
+        "mean_viol_pct": 0.0,
+        "peak_viol_pct": 0.0,
+        "max_peak_viol_pct": 0.0,
+        "pen_score": 9.305738769779303,
+        "q_cbf": 7.240017164754945
+      },
+      "Abl_NoConformalBarrier_MPC": {
+        "survival_rate_pct": 80.0,
+        "safe_step_pct": 92.5,
+        "track_rmse_pct": 9.413630462293494,
+        "mean_viol_pct": 0.06937514895766676,
+        "peak_viol_pct": 0.35955594135687197,
+        "max_peak_viol_pct": 2.157348633605907,
+        "pen_score": 12.945788893019522,
+        "q_cbf": 0.0
+      },
+      "Abl_NoPhysicsAnchor_MPC": {
+        "survival_rate_pct": 100.0,
+        "safe_step_pct": 100.0,
+        "track_rmse_pct": 9.260149941344949,
+        "mean_viol_pct": 0.0,
+        "peak_viol_pct": 0.0,
+        "max_peak_viol_pct": 0.0,
+        "pen_score": 9.260149941344949,
+        "q_cbf": 5.878113058718289
+      },
+      "Direct_GPR_MPC": {
+        "survival_rate_pct": 80.0,
+        "safe_step_pct": 94.99999999999999,
+        "track_rmse_pct": 9.315651479911011,
+        "mean_viol_pct": 0.03307201512058182,
+        "peak_viol_pct": 0.23553365726180348,
+        "max_peak_viol_pct": 1.5165663633291238,
+        "pen_score": 11.320120144234574,
+        "q_cbf": 0.0
+      },
+      "Direct_CatBoost_MPC": {
+        "survival_rate_pct": 100.0,
+        "safe_step_pct": 100.0,
+        "track_rmse_pct": 12.964595225369848,
+        "mean_viol_pct": 0.0,
+        "peak_viol_pct": 0.0,
+        "max_peak_viol_pct": 0.0,
+        "pen_score": 12.964595225369848,
+        "q_cbf": 0.0
+      },
+      "Direct_MLP_MPC": {
+        "survival_rate_pct": 100.0,
+        "safe_step_pct": 100.0,
+        "track_rmse_pct": 9.2064911426193,
+        "mean_viol_pct": 0.0,
+        "peak_viol_pct": 0.0,
+        "max_peak_viol_pct": 0.0,
+        "pen_score": 9.2064911426193,
+        "q_cbf": 0.0
+      },
+      "Coarse_Physics_MPC": {
+        "survival_rate_pct": 0.0,
+        "safe_step_pct": 44.285714285714285,
+        "track_rmse_pct": 12.328883739870076,
+        "mean_viol_pct": 2.0893014403341867,
+        "peak_viol_pct": 4.8504668063063505,
+        "max_peak_viol_pct": 6.661254640575469,
+        "pen_score": 88.8137537797565,
+        "q_cbf": 0.0
+      },
+      "PID_Tuned": {
+        "survival_rate_pct": 0.0,
+        "safe_step_pct": 68.92857142857142,
+        "track_rmse_pct": 19.945020053609987,
+        "mean_viol_pct": 2.0329948982629817,
+        "peak_viol_pct": 11.1681875486361,
+        "max_peak_viol_pct": 21.2948244659139,
+        "pen_score": 126.610830253365,
+        "q_cbf": 0.0
+      }
+    },
+    "EM_MagLev_GapControl": {
+      "BW_PLE_MPC_TWIN_PRISM": {
+        "survival_rate_pct": 100.0,
+        "safe_step_pct": 100.0,
+        "track_rmse_pct": 17.903539712139228,
+        "mean_viol_pct": 0.0,
+        "peak_viol_pct": 0.0,
+        "max_peak_viol_pct": 0.0,
+        "pen_score": 17.903539712139228,
+        "q_cbf": 4.717589871793749
+      },
+      "Abl_NoConformalBarrier_MPC": {
+        "survival_rate_pct": 80.0,
+        "safe_step_pct": 98.21428571428571,
+        "track_rmse_pct": 17.90700270072106,
+        "mean_viol_pct": 0.005168076225597068,
+        "peak_viol_pct": 0.06758401266500777,
+        "max_peak_viol_pct": 0.5809087521965774,
+        "pen_score": 18.374124669686022,
+        "q_cbf": 0.0
+      },
+      "Abl_NoPhysicsAnchor_MPC": {
+        "survival_rate_pct": 100.0,
+        "safe_step_pct": 100.0,
+        "track_rmse_pct": 17.741967395534886,
+        "mean_viol_pct": 0.0,
+        "peak_viol_pct": 0.0,
+        "max_peak_viol_pct": 0.0,
+        "pen_score": 17.741967395534886,
+        "q_cbf": 7.2269771940590335
+      },
+      "Direct_GPR_MPC": {
+        "survival_rate_pct": 70.0,
+        "safe_step_pct": 98.57142857142858,
+        "track_rmse_pct": 17.78778311354083,
+        "mean_viol_pct": 0.03891291033354154,
+        "peak_viol_pct": 0.9214527783436133,
+        "max_peak_viol_pct": 4.657636112761771,
+        "pen_score": 23.367869763597433,
+        "q_cbf": 0.0
+      },
+      "Direct_CatBoost_MPC": {
+        "survival_rate_pct": 100.0,
+        "safe_step_pct": 100.0,
+        "track_rmse_pct": 53.505556156612386,
+        "mean_viol_pct": 0.0,
+        "peak_viol_pct": 0.0,
+        "max_peak_viol_pct": 0.0,
+        "pen_score": 53.505556156612386,
+        "q_cbf": 0.0
+      },
+      "Direct_MLP_MPC": {
+        "survival_rate_pct": 0.0,
+        "safe_step_pct": 78.21428571428571,
+        "track_rmse_pct": 21.078341254511862,
+        "mean_viol_pct": 1.2559980159570017,
+        "peak_viol_pct": 10.923732300623705,
+        "max_peak_viol_pct": 14.35161838914382,
+        "pen_score": 107.09695315655543,
+        "q_cbf": 0.0
+      },
+      "Coarse_Physics_MPC": {
+        "survival_rate_pct": 90.0,
+        "safe_step_pct": 99.28571428571429,
+        "track_rmse_pct": 18.004018317165908,
+        "mean_viol_pct": 0.0007002590008183436,
+        "peak_viol_pct": 0.018347020866392182,
+        "max_peak_viol_pct": 0.18347020866392183,
+        "pen_score": 18.11325989651833,
+        "q_cbf": 0.0
+      },
+      "PID_Tuned": {
+        "survival_rate_pct": 0.0,
+        "safe_step_pct": 53.92857142857142,
+        "track_rmse_pct": 85.36478948602351,
+        "mean_viol_pct": 44.57129391168028,
+        "peak_viol_pct": 190.48202349935212,
+        "max_peak_viol_pct": 252.88233395138627,
+        "pen_score": 2152.0572547747915,
+        "q_cbf": 0.0
+      }
+    },
+    "Nuclear_PointKinetics_Power": {
+      "BW_PLE_MPC_TWIN_PRISM": {
+        "survival_rate_pct": 100.0,
+        "safe_step_pct": 100.0,
+        "track_rmse_pct": 6.368845674226869,
+        "mean_viol_pct": 0.0,
+        "peak_viol_pct": 0.0,
+        "max_peak_viol_pct": 0.0,
+        "pen_score": 6.368845674226869,
+        "q_cbf": 2.3784718969919947
+      },
+      "Abl_NoConformalBarrier_MPC": {
+        "survival_rate_pct": 100.0,
+        "safe_step_pct": 100.0,
+        "track_rmse_pct": 6.368845674226869,
+        "mean_viol_pct": 0.0,
+        "peak_viol_pct": 0.0,
+        "max_peak_viol_pct": 0.0,
+        "pen_score": 6.368845674226869,
+        "q_cbf": 0.0
+      },
+      "Abl_NoPhysicsAnchor_MPC": {
+        "survival_rate_pct": 100.0,
+        "safe_step_pct": 100.0,
+        "track_rmse_pct": 6.062840027557028,
+        "mean_viol_pct": 0.0,
+        "peak_viol_pct": 0.0,
+        "max_peak_viol_pct": 0.0,
+        "pen_score": 6.062840027557028,
+        "q_cbf": 3.976281533354496
+      },
+      "Direct_GPR_MPC": {
+        "survival_rate_pct": 100.0,
+        "safe_step_pct": 100.0,
+        "track_rmse_pct": 6.042602960060841,
+        "mean_viol_pct": 0.0,
+        "peak_viol_pct": 0.0,
+        "max_peak_viol_pct": 0.0,
+        "pen_score": 6.042602960060841,
+        "q_cbf": 0.0
+      },
+      "Direct_CatBoost_MPC": {
+        "survival_rate_pct": 100.0,
+        "safe_step_pct": 100.0,
+        "track_rmse_pct": 8.938757254838036,
+        "mean_viol_pct": 0.0,
+        "peak_viol_pct": 0.0,
+        "max_peak_viol_pct": 0.0,
+        "pen_score": 8.938757254838036,
+        "q_cbf": 0.0
+      },
+      "Direct_MLP_MPC": {
+        "survival_rate_pct": 100.0,
+        "safe_step_pct": 100.0,
+        "track_rmse_pct": 6.4621659614847236,
+        "mean_viol_pct": 0.0,
+        "peak_viol_pct": 0.0,
+        "max_peak_viol_pct": 0.0,
+        "pen_score": 6.4621659614847236,
+        "q_cbf": 0.0
+      },
+      "Coarse_Physics_MPC": {
+        "survival_rate_pct": 40.0,
+        "safe_step_pct": 78.92857142857142,
+        "track_rmse_pct": 7.334820536501381,
+        "mean_viol_pct": 0.2576910261211562,
+        "peak_viol_pct": 1.4944528695294228,
+        "max_peak_viol_pct": 3.957249490223584,
+        "pen_score": 21.249360537177402,
+        "q_cbf": 0.0
+      },
+      "PID_Tuned": {
+        "survival_rate_pct": 0.0,
+        "safe_step_pct": 76.42857142857142,
+        "track_rmse_pct": 14.431111275519735,
+        "mean_viol_pct": 1.3513161816828723,
+        "peak_viol_pct": 10.955072137471006,
+        "max_peak_viol_pct": 15.585596857007728,
+        "pen_score": 102.98937650494656,
+        "q_cbf": 0.0
+      }
+    },
+    "Space_Entry_HeatFluxControl": {
+      "BW_PLE_MPC_TWIN_PRISM": {
+        "survival_rate_pct": 100.0,
+        "safe_step_pct": 100.0,
+        "track_rmse_pct": 6.018535125787345,
+        "mean_viol_pct": 0.0,
+        "peak_viol_pct": 0.0,
+        "max_peak_viol_pct": 0.0,
+        "pen_score": 6.018535125787345,
+        "q_cbf": 3.943178627362175
+      },
+      "Abl_NoConformalBarrier_MPC": {
+        "survival_rate_pct": 100.0,
+        "safe_step_pct": 100.0,
+        "track_rmse_pct": 6.018535125787345,
+        "mean_viol_pct": 0.0,
+        "peak_viol_pct": 0.0,
+        "max_peak_viol_pct": 0.0,
+        "pen_score": 6.018535125787345,
+        "q_cbf": 0.0
+      },
+      "Abl_NoPhysicsAnchor_MPC": {
+        "survival_rate_pct": 100.0,
+        "safe_step_pct": 100.0,
+        "track_rmse_pct": 6.045897891188998,
+        "mean_viol_pct": 0.0,
+        "peak_viol_pct": 0.0,
+        "max_peak_viol_pct": 0.0,
+        "pen_score": 6.045897891188998,
+        "q_cbf": 3.8338135534984814
+      },
+      "Direct_GPR_MPC": {
+        "survival_rate_pct": 100.0,
+        "safe_step_pct": 100.0,
+        "track_rmse_pct": 6.045897891188998,
+        "mean_viol_pct": 0.0,
+        "peak_viol_pct": 0.0,
+        "max_peak_viol_pct": 0.0,
+        "pen_score": 6.045897891188998,
+        "q_cbf": 0.0
+      },
+      "Direct_CatBoost_MPC": {
+        "survival_rate_pct": 100.0,
+        "safe_step_pct": 100.0,
+        "track_rmse_pct": 9.182417946292022,
+        "mean_viol_pct": 0.0,
+        "peak_viol_pct": 0.0,
+        "max_peak_viol_pct": 0.0,
+        "pen_score": 9.182417946292022,
+        "q_cbf": 0.0
+      },
+      "Direct_MLP_MPC": {
+        "survival_rate_pct": 100.0,
+        "safe_step_pct": 100.0,
+        "track_rmse_pct": 5.866357308797006,
+        "mean_viol_pct": 0.0,
+        "peak_viol_pct": 0.0,
+        "max_peak_viol_pct": 0.0,
+        "pen_score": 5.866357308797006,
+        "q_cbf": 0.0
+      },
+      "Coarse_Physics_MPC": {
+        "survival_rate_pct": 20.0,
+        "safe_step_pct": 55.71428571428572,
+        "track_rmse_pct": 7.599190942642122,
+        "mean_viol_pct": 0.6449588440150266,
+        "peak_viol_pct": 3.191392654589525,
+        "max_peak_viol_pct": 5.827089928874666,
+        "pen_score": 39.68012531596541,
+        "q_cbf": 0.0
+      },
+      "PID_Tuned": {
+        "survival_rate_pct": 0.0,
+        "safe_step_pct": 71.42857142857143,
+        "track_rmse_pct": 14.350743708275425,
+        "mean_viol_pct": 1.8227479833591402,
+        "peak_viol_pct": 13.710648709848689,
+        "max_peak_viol_pct": 16.075381031404863,
+        "pen_score": 128.47268684149736,
+        "q_cbf": 0.0
+      }
+    },
+    "Geo_Reservoir_PorePressure": {
+      "BW_PLE_MPC_TWIN_PRISM": {
+        "survival_rate_pct": 100.0,
+        "safe_step_pct": 100.0,
+        "track_rmse_pct": 7.397431431039337,
+        "mean_viol_pct": 0.0,
+        "peak_viol_pct": 0.0,
+        "max_peak_viol_pct": 0.0,
+        "pen_score": 7.397431431039337,
+        "q_cbf": 6.168189403208545
+      },
+      "Abl_NoConformalBarrier_MPC": {
+        "survival_rate_pct": 100.0,
+        "safe_step_pct": 100.0,
+        "track_rmse_pct": 7.383032748562217,
+        "mean_viol_pct": 0.0,
+        "peak_viol_pct": 0.0,
+        "max_peak_viol_pct": 0.0,
+        "pen_score": 7.383032748562217,
+        "q_cbf": 0.0
+      },
+      "Abl_NoPhysicsAnchor_MPC": {
+        "survival_rate_pct": 100.0,
+        "safe_step_pct": 100.0,
+        "track_rmse_pct": 23.26193466652572,
+        "mean_viol_pct": 0.0,
+        "peak_viol_pct": 0.0,
+        "max_peak_viol_pct": 0.0,
+        "pen_score": 23.26193466652572,
+        "q_cbf": 11.35066770122105
+      },
+      "Direct_GPR_MPC": {
+        "survival_rate_pct": 100.0,
+        "safe_step_pct": 100.0,
+        "track_rmse_pct": 7.378635072814345,
+        "mean_viol_pct": 0.0,
+        "peak_viol_pct": 0.0,
+        "max_peak_viol_pct": 0.0,
+        "pen_score": 7.378635072814345,
+        "q_cbf": 0.0
+      },
+      "Direct_CatBoost_MPC": {
+        "survival_rate_pct": 100.0,
+        "safe_step_pct": 100.0,
+        "track_rmse_pct": 12.01220173734264,
+        "mean_viol_pct": 0.0,
+        "peak_viol_pct": 0.0,
+        "max_peak_viol_pct": 0.0,
+        "pen_score": 12.01220173734264,
+        "q_cbf": 0.0
+      },
+      "Direct_MLP_MPC": {
+        "survival_rate_pct": 100.0,
+        "safe_step_pct": 100.0,
+        "track_rmse_pct": 7.357479509625951,
+        "mean_viol_pct": 0.0,
+        "peak_viol_pct": 0.0,
+        "max_peak_viol_pct": 0.0,
+        "pen_score": 7.357479509625951,
+        "q_cbf": 0.0
+      },
+      "Coarse_Physics_MPC": {
+        "survival_rate_pct": 100.0,
+        "safe_step_pct": 100.0,
+        "track_rmse_pct": 7.833528800005223,
+        "mean_viol_pct": 0.0,
+        "peak_viol_pct": 0.0,
+        "max_peak_viol_pct": 0.0,
+        "pen_score": 7.833528800005223,
+        "q_cbf": 0.0
+      },
+      "PID_Tuned": {
+        "survival_rate_pct": 30.0,
+        "safe_step_pct": 81.42857142857142,
+        "track_rmse_pct": 12.279089765414167,
+        "mean_viol_pct": 0.5859426891753989,
+        "peak_viol_pct": 3.315612368044172,
+        "max_peak_viol_pct": 8.134081422353724,
+        "pen_score": 43.505718835020005,
+        "q_cbf": 0.0
+      }
+    },
+    "Robo_PMSM_ThermalTorque": {
+      "BW_PLE_MPC_TWIN_PRISM": {
+        "survival_rate_pct": 100.0,
+        "safe_step_pct": 100.0,
+        "track_rmse_pct": 4.50781651304404,
+        "mean_viol_pct": 0.0,
+        "peak_viol_pct": 0.0,
+        "max_peak_viol_pct": 0.0,
+        "pen_score": 4.50781651304404,
+        "q_cbf": 4.689223722890618
+      },
+      "Abl_NoConformalBarrier_MPC": {
+        "survival_rate_pct": 100.0,
+        "safe_step_pct": 100.0,
+        "track_rmse_pct": 4.4695120955647365,
+        "mean_viol_pct": 0.0,
+        "peak_viol_pct": 0.0,
+        "max_peak_viol_pct": 0.0,
+        "pen_score": 4.4695120955647365,
+        "q_cbf": 0.0
+      },
+      "Abl_NoPhysicsAnchor_MPC": {
+        "survival_rate_pct": 100.0,
+        "safe_step_pct": 100.0,
+        "track_rmse_pct": 5.320850434418299,
+        "mean_viol_pct": 0.0,
+        "peak_viol_pct": 0.0,
+        "max_peak_viol_pct": 0.0,
+        "pen_score": 5.320850434418299,
+        "q_cbf": 5.874576030003691
+      },
+      "Direct_GPR_MPC": {
+        "survival_rate_pct": 100.0,
+        "safe_step_pct": 100.0,
+        "track_rmse_pct": 5.256600307090515,
+        "mean_viol_pct": 0.0,
+        "peak_viol_pct": 0.0,
+        "max_peak_viol_pct": 0.0,
+        "pen_score": 5.256600307090515,
+        "q_cbf": 0.0
+      },
+      "Direct_CatBoost_MPC": {
+        "survival_rate_pct": 100.0,
+        "safe_step_pct": 100.0,
+        "track_rmse_pct": 11.898260394040015,
+        "mean_viol_pct": 0.0,
+        "peak_viol_pct": 0.0,
+        "max_peak_viol_pct": 0.0,
+        "pen_score": 11.898260394040015,
+        "q_cbf": 0.0
+      },
+      "Direct_MLP_MPC": {
+        "survival_rate_pct": 100.0,
+        "safe_step_pct": 100.0,
+        "track_rmse_pct": 4.927697651275357,
+        "mean_viol_pct": 0.0,
+        "peak_viol_pct": 0.0,
+        "max_peak_viol_pct": 0.0,
+        "pen_score": 4.927697651275357,
+        "q_cbf": 0.0
+      },
+      "Coarse_Physics_MPC": {
+        "survival_rate_pct": 0.0,
+        "safe_step_pct": 54.28571428571429,
+        "track_rmse_pct": 10.689522719098736,
+        "mean_viol_pct": 1.14819911332045,
+        "peak_viol_pct": 5.317486531337865,
+        "max_peak_viol_pct": 9.504524865381079,
+        "pen_score": 65.9819332087993,
+        "q_cbf": 0.0
+      },
+      "PID_Tuned": {
+        "survival_rate_pct": 0.0,
+        "safe_step_pct": 63.57142857142858,
+        "track_rmse_pct": 22.475031622061667,
+        "mean_viol_pct": 4.527077206162592,
+        "peak_viol_pct": 25.71765101095115,
+        "max_peak_viol_pct": 30.23021484151777,
+        "pen_score": 264.2402168308823,
+        "q_cbf": 0.0
+      }
+    },
+    "Mat_Furnace_CreepStress": {
+      "BW_PLE_MPC_TWIN_PRISM": {
+        "survival_rate_pct": 100.0,
+        "safe_step_pct": 100.0,
+        "track_rmse_pct": 9.663672910265962,
+        "mean_viol_pct": 0.0,
+        "peak_viol_pct": 0.0,
+        "max_peak_viol_pct": 0.0,
+        "pen_score": 9.663672910265962,
+        "q_cbf": 17.187447654716646
+      },
+      "Abl_NoConformalBarrier_MPC": {
+        "survival_rate_pct": 100.0,
+        "safe_step_pct": 100.0,
+        "track_rmse_pct": 6.316534362160263,
+        "mean_viol_pct": 0.0,
+        "peak_viol_pct": 0.0,
+        "max_peak_viol_pct": 0.0,
+        "pen_score": 6.316534362160263,
+        "q_cbf": 0.0
+      },
+      "Abl_NoPhysicsAnchor_MPC": {
+        "survival_rate_pct": 100.0,
+        "safe_step_pct": 100.0,
+        "track_rmse_pct": 14.10486814067267,
+        "mean_viol_pct": 0.0,
+        "peak_viol_pct": 0.0,
+        "max_peak_viol_pct": 0.0,
+        "pen_score": 14.10486814067267,
+        "q_cbf": 26.892969541952105
+      },
+      "Direct_GPR_MPC": {
+        "survival_rate_pct": 100.0,
+        "safe_step_pct": 100.0,
+        "track_rmse_pct": 6.119133363473657,
+        "mean_viol_pct": 0.0,
+        "peak_viol_pct": 0.0,
+        "max_peak_viol_pct": 0.0,
+        "pen_score": 6.119133363473657,
+        "q_cbf": 0.0
+      },
+      "Direct_CatBoost_MPC": {
+        "survival_rate_pct": 100.0,
+        "safe_step_pct": 100.0,
+        "track_rmse_pct": 9.600693021406233,
+        "mean_viol_pct": 0.0,
+        "peak_viol_pct": 0.0,
+        "max_peak_viol_pct": 0.0,
+        "pen_score": 9.600693021406233,
+        "q_cbf": 0.0
+      },
+      "Direct_MLP_MPC": {
+        "survival_rate_pct": 100.0,
+        "safe_step_pct": 100.0,
+        "track_rmse_pct": 7.276206830280268,
+        "mean_viol_pct": 0.0,
+        "peak_viol_pct": 0.0,
+        "max_peak_viol_pct": 0.0,
+        "pen_score": 7.276206830280268,
+        "q_cbf": 0.0
+      },
+      "Coarse_Physics_MPC": {
+        "survival_rate_pct": 100.0,
+        "safe_step_pct": 100.0,
+        "track_rmse_pct": 6.230300426880656,
+        "mean_viol_pct": 0.0,
+        "peak_viol_pct": 0.0,
+        "max_peak_viol_pct": 0.0,
+        "pen_score": 6.230300426880656,
+        "q_cbf": 0.0
+      },
+      "PID_Tuned": {
+        "survival_rate_pct": 0.0,
+        "safe_step_pct": 73.21428571428572,
+        "track_rmse_pct": 17.132208796947,
+        "mean_viol_pct": 2.2630866605146216,
+        "peak_viol_pct": 14.63529874119078,
+        "max_peak_viol_pct": 19.4775507477575,
+        "pen_score": 146.88586901576645,
+        "q_cbf": 0.0
+      }
+    },
+    "AcoustOpt_LaserCavity_Lock": {
+      "BW_PLE_MPC_TWIN_PRISM": {
+        "survival_rate_pct": 100.0,
+        "safe_step_pct": 100.0,
+        "track_rmse_pct": 7.262976719906369,
+        "mean_viol_pct": 0.0,
+        "peak_viol_pct": 0.0,
+        "max_peak_viol_pct": 0.0,
+        "pen_score": 7.262976719906369,
+        "q_cbf": 3.6305620076157465
+      },
+      "Abl_NoConformalBarrier_MPC": {
+        "survival_rate_pct": 70.0,
+        "safe_step_pct": 94.64285714285714,
+        "track_rmse_pct": 7.320914390820373,
+        "mean_viol_pct": 0.03766692485748439,
+        "peak_viol_pct": 0.3154636973479915,
+        "max_peak_viol_pct": 1.7547500419029052,
+        "pen_score": 9.839905998997441,
+        "q_cbf": 0.0
+      },
+      "Abl_NoPhysicsAnchor_MPC": {
+        "survival_rate_pct": 100.0,
+        "safe_step_pct": 100.0,
+        "track_rmse_pct": 7.186461193608014,
+        "mean_viol_pct": 0.0,
+        "peak_viol_pct": 0.0,
+        "max_peak_viol_pct": 0.0,
+        "pen_score": 7.186461193608014,
+        "q_cbf": 4.811076780007882
+      },
+      "Direct_GPR_MPC": {
+        "survival_rate_pct": 100.0,
+        "safe_step_pct": 100.0,
+        "track_rmse_pct": 7.194384972282776,
+        "mean_viol_pct": 0.0,
+        "peak_viol_pct": 0.0,
+        "max_peak_viol_pct": 0.0,
+        "pen_score": 7.194384972282776,
+        "q_cbf": 0.0
+      },
+      "Direct_CatBoost_MPC": {
+        "survival_rate_pct": 100.0,
+        "safe_step_pct": 100.0,
+        "track_rmse_pct": 12.89683022708887,
+        "mean_viol_pct": 0.0,
+        "peak_viol_pct": 0.0,
+        "max_peak_viol_pct": 0.0,
+        "pen_score": 12.89683022708887,
+        "q_cbf": 0.0
+      },
+      "Direct_MLP_MPC": {
+        "survival_rate_pct": 100.0,
+        "safe_step_pct": 100.0,
+        "track_rmse_pct": 7.169924206194864,
+        "mean_viol_pct": 0.0,
+        "peak_viol_pct": 0.0,
+        "max_peak_viol_pct": 0.0,
+        "pen_score": 7.169924206194864,
+        "q_cbf": 0.0
+      },
+      "Coarse_Physics_MPC": {
+        "survival_rate_pct": 100.0,
+        "safe_step_pct": 100.0,
+        "track_rmse_pct": 6.944491815451026,
+        "mean_viol_pct": 0.0,
+        "peak_viol_pct": 0.0,
+        "max_peak_viol_pct": 0.0,
+        "pen_score": 6.944491815451026,
+        "q_cbf": 0.0
+      },
+      "PID_Tuned": {
+        "survival_rate_pct": 10.0,
+        "safe_step_pct": 79.64285714285714,
+        "track_rmse_pct": 17.4505454684719,
+        "mean_viol_pct": 1.5527760488828535,
+        "peak_viol_pct": 11.392208727929242,
+        "max_peak_viol_pct": 20.284092078299206,
+        "pen_score": 113.23099033018946,
+        "q_cbf": 0.0
+      }
+    },
+    "Echem_LiIon_FastCharge": {
+      "BW_PLE_MPC_TWIN_PRISM": {
+        "survival_rate_pct": 100.0,
+        "safe_step_pct": 100.0,
+        "track_rmse_pct": 8.776057079950139,
+        "mean_viol_pct": 0.0,
+        "peak_viol_pct": 0.0,
+        "max_peak_viol_pct": 0.0,
+        "pen_score": 8.776057079950139,
+        "q_cbf": 3.3634991381982484
+      },
+      "Abl_NoConformalBarrier_MPC": {
+        "survival_rate_pct": 80.0,
+        "safe_step_pct": 93.21428571428571,
+        "track_rmse_pct": 8.828077073502946,
+        "mean_viol_pct": 0.0739321208621445,
+        "peak_viol_pct": 0.3541316135388004,
+        "max_peak_viol_pct": 2.2672428142082324,
+        "pen_score": 12.44703816275056,
+        "q_cbf": 0.0
+      },
+      "Abl_NoPhysicsAnchor_MPC": {
+        "survival_rate_pct": 100.0,
+        "safe_step_pct": 100.0,
+        "track_rmse_pct": 8.718410254106752,
+        "mean_viol_pct": 0.0,
+        "peak_viol_pct": 0.0,
+        "max_peak_viol_pct": 0.0,
+        "pen_score": 8.718410254106752,
+        "q_cbf": 5.366551599952496
+      },
+      "Direct_GPR_MPC": {
+        "survival_rate_pct": 80.0,
+        "safe_step_pct": 92.14285714285714,
+        "track_rmse_pct": 8.833689767432817,
+        "mean_viol_pct": 0.08921035285098881,
+        "peak_viol_pct": 0.3954237758926117,
+        "max_peak_viol_pct": 2.3739935560943124,
+        "pen_score": 13.041067468170596,
+        "q_cbf": 0.0
+      },
+      "Direct_CatBoost_MPC": {
+        "survival_rate_pct": 100.0,
+        "safe_step_pct": 100.0,
+        "track_rmse_pct": 12.67427424602085,
+        "mean_viol_pct": 0.0,
+        "peak_viol_pct": 0.0,
+        "max_peak_viol_pct": 0.0,
+        "pen_score": 12.67427424602085,
+        "q_cbf": 0.0
+      },
+      "Direct_MLP_MPC": {
+        "survival_rate_pct": 100.0,
+        "safe_step_pct": 100.0,
+        "track_rmse_pct": 8.662588202570163,
+        "mean_viol_pct": 0.0,
+        "peak_viol_pct": 0.0,
+        "max_peak_viol_pct": 0.0,
+        "pen_score": 8.662588202570163,
+        "q_cbf": 0.0
+      },
+      "Coarse_Physics_MPC": {
+        "survival_rate_pct": 30.0,
+        "safe_step_pct": 67.85714285714286,
+        "track_rmse_pct": 9.996090945916137,
+        "mean_viol_pct": 0.6794634255092833,
+        "peak_viol_pct": 2.1935250118494483,
+        "max_peak_viol_pct": 4.781252144362599,
+        "pen_score": 37.95030164289546,
+        "q_cbf": 0.0
+      },
+      "PID_Tuned": {
+        "survival_rate_pct": 0.0,
+        "safe_step_pct": 77.85714285714286,
+        "track_rmse_pct": 15.321465409735413,
+        "mean_viol_pct": 1.1514614934543312,
+        "peak_viol_pct": 6.955776117987436,
+        "max_peak_viol_pct": 17.306627350951583,
+        "pen_score": 78.88688333603088,
+        "q_cbf": 0.0
+      }
+    },
+    "Therm_DataCenter_Chiller": {
+      "BW_PLE_MPC_TWIN_PRISM": {
+        "survival_rate_pct": 100.0,
+        "safe_step_pct": 100.0,
+        "track_rmse_pct": 5.74750207178416,
+        "mean_viol_pct": 0.0,
+        "peak_viol_pct": 0.0,
+        "max_peak_viol_pct": 0.0,
+        "pen_score": 5.74750207178416,
+        "q_cbf": 9.402753599389733
+      },
+      "Abl_NoConformalBarrier_MPC": {
+        "survival_rate_pct": 100.0,
+        "safe_step_pct": 100.0,
+        "track_rmse_pct": 5.741965489758824,
+        "mean_viol_pct": 0.0,
+        "peak_viol_pct": 0.0,
+        "max_peak_viol_pct": 0.0,
+        "pen_score": 5.741965489758824,
+        "q_cbf": 0.0
+      },
+      "Abl_NoPhysicsAnchor_MPC": {
+        "survival_rate_pct": 100.0,
+        "safe_step_pct": 100.0,
+        "track_rmse_pct": 5.89694717040625,
+        "mean_viol_pct": 0.0,
+        "peak_viol_pct": 0.0,
+        "max_peak_viol_pct": 0.0,
+        "pen_score": 5.89694717040625,
+        "q_cbf": 11.772663531627343
+      },
+      "Direct_GPR_MPC": {
+        "survival_rate_pct": 100.0,
+        "safe_step_pct": 100.0,
+        "track_rmse_pct": 5.904912165189226,
+        "mean_viol_pct": 0.0,
+        "peak_viol_pct": 0.0,
+        "max_peak_viol_pct": 0.0,
+        "pen_score": 5.904912165189226,
+        "q_cbf": 0.0
+      },
+      "Direct_CatBoost_MPC": {
+        "survival_rate_pct": 100.0,
+        "safe_step_pct": 100.0,
+        "track_rmse_pct": 11.57091888450285,
+        "mean_viol_pct": 0.0,
+        "peak_viol_pct": 0.0,
+        "max_peak_viol_pct": 0.0,
+        "pen_score": 11.57091888450285,
+        "q_cbf": 0.0
+      },
+      "Direct_MLP_MPC": {
+        "survival_rate_pct": 100.0,
+        "safe_step_pct": 100.0,
+        "track_rmse_pct": 6.110391719507449,
+        "mean_viol_pct": 0.0,
+        "peak_viol_pct": 0.0,
+        "max_peak_viol_pct": 0.0,
+        "pen_score": 6.110391719507449,
+        "q_cbf": 0.0
+      },
+      "Coarse_Physics_MPC": {
+        "survival_rate_pct": 80.0,
+        "safe_step_pct": 97.85714285714286,
+        "track_rmse_pct": 6.398296429924952,
+        "mean_viol_pct": 0.0097725664057866,
+        "peak_viol_pct": 0.13357239560652762,
+        "max_peak_viol_pct": 0.6844760314202286,
+        "pen_score": 7.310472568102256,
+        "q_cbf": 0.0
+      },
+      "PID_Tuned": {
+        "survival_rate_pct": 0.0,
+        "safe_step_pct": 72.85714285714286,
+        "track_rmse_pct": 18.17090217288778,
+        "mean_viol_pct": 2.2537106891737424,
+        "peak_viol_pct": 15.70090203532592,
+        "max_peak_viol_pct": 26.645443443810912,
+        "pen_score": 153.01817957886095,
+        "q_cbf": 0.0
+      }
+    }
+  },
+  "q_cbf": {
+    "Struct_ActiveDamper_Duffing": {
+      "BW_PLE_MPC_TWIN_PRISM": 8.401963226765414,
+      "Abl_NoConformalBarrier_MPC": 0.0,
+      "Abl_NoPhysicsAnchor_MPC": 11.583486980551841,
+      "Direct_GPR_MPC": 0.0,
+      "Direct_CatBoost_MPC": 0.0,
+      "Direct_MLP_MPC": 0.0,
+      "Coarse_Physics_MPC": 0.0,
+      "PID_Tuned": 0.0
+    },
+    "Aero_Turbine_SurgeControl": {
+      "BW_PLE_MPC_TWIN_PRISM": 3.8179735361117744,
+      "Abl_NoConformalBarrier_MPC": 0.0,
+      "Abl_NoPhysicsAnchor_MPC": 5.299742235943792,
+      "Direct_GPR_MPC": 0.0,
+      "Direct_CatBoost_MPC": 0.0,
+      "Direct_MLP_MPC": 0.0,
+      "Coarse_Physics_MPC": 0.0,
+      "PID_Tuned": 0.0
+    },
+    "Chem_CSTR_RunawayControl": {
+      "BW_PLE_MPC_TWIN_PRISM": 7.240017164754945,
+      "Abl_NoConformalBarrier_MPC": 0.0,
+      "Abl_NoPhysicsAnchor_MPC": 5.878113058718289,
+      "Direct_GPR_MPC": 0.0,
+      "Direct_CatBoost_MPC": 0.0,
+      "Direct_MLP_MPC": 0.0,
+      "Coarse_Physics_MPC": 0.0,
+      "PID_Tuned": 0.0
+    },
+    "EM_MagLev_GapControl": {
+      "BW_PLE_MPC_TWIN_PRISM": 4.717589871793749,
+      "Abl_NoConformalBarrier_MPC": 0.0,
+      "Abl_NoPhysicsAnchor_MPC": 7.2269771940590335,
+      "Direct_GPR_MPC": 0.0,
+      "Direct_CatBoost_MPC": 0.0,
+      "Direct_MLP_MPC": 0.0,
+      "Coarse_Physics_MPC": 0.0,
+      "PID_Tuned": 0.0
+    },
+    "Nuclear_PointKinetics_Power": {
+      "BW_PLE_MPC_TWIN_PRISM": 2.3784718969919947,
+      "Abl_NoConformalBarrier_MPC": 0.0,
+      "Abl_NoPhysicsAnchor_MPC": 3.976281533354496,
+      "Direct_GPR_MPC": 0.0,
+      "Direct_CatBoost_MPC": 0.0,
+      "Direct_MLP_MPC": 0.0,
+      "Coarse_Physics_MPC": 0.0,
+      "PID_Tuned": 0.0
+    },
+    "Space_Entry_HeatFluxControl": {
+      "BW_PLE_MPC_TWIN_PRISM": 3.943178627362175,
+      "Abl_NoConformalBarrier_MPC": 0.0,
+      "Abl_NoPhysicsAnchor_MPC": 3.8338135534984814,
+      "Direct_GPR_MPC": 0.0,
+      "Direct_CatBoost_MPC": 0.0,
+      "Direct_MLP_MPC": 0.0,
+      "Coarse_Physics_MPC": 0.0,
+      "PID_Tuned": 0.0
+    },
+    "Geo_Reservoir_PorePressure": {
+      "BW_PLE_MPC_TWIN_PRISM": 6.168189403208545,
+      "Abl_NoConformalBarrier_MPC": 0.0,
+      "Abl_NoPhysicsAnchor_MPC": 11.35066770122105,
+      "Direct_GPR_MPC": 0.0,
+      "Direct_CatBoost_MPC": 0.0,
+      "Direct_MLP_MPC": 0.0,
+      "Coarse_Physics_MPC": 0.0,
+      "PID_Tuned": 0.0
+    },
+    "Robo_PMSM_ThermalTorque": {
+      "BW_PLE_MPC_TWIN_PRISM": 4.689223722890618,
+      "Abl_NoConformalBarrier_MPC": 0.0,
+      "Abl_NoPhysicsAnchor_MPC": 5.874576030003691,
+      "Direct_GPR_MPC": 0.0,
+      "Direct_CatBoost_MPC": 0.0,
+      "Direct_MLP_MPC": 0.0,
+      "Coarse_Physics_MPC": 0.0,
+      "PID_Tuned": 0.0
+    },
+    "Mat_Furnace_CreepStress": {
+      "BW_PLE_MPC_TWIN_PRISM": 17.187447654716646,
+      "Abl_NoConformalBarrier_MPC": 0.0,
+      "Abl_NoPhysicsAnchor_MPC": 26.892969541952105,
+      "Direct_GPR_MPC": 0.0,
+      "Direct_CatBoost_MPC": 0.0,
+      "Direct_MLP_MPC": 0.0,
+      "Coarse_Physics_MPC": 0.0,
+      "PID_Tuned": 0.0
+    },
+    "AcoustOpt_LaserCavity_Lock": {
+      "BW_PLE_MPC_TWIN_PRISM": 3.6305620076157465,
+      "Abl_NoConformalBarrier_MPC": 0.0,
+      "Abl_NoPhysicsAnchor_MPC": 4.811076780007882,
+      "Direct_GPR_MPC": 0.0,
+      "Direct_CatBoost_MPC": 0.0,
+      "Direct_MLP_MPC": 0.0,
+      "Coarse_Physics_MPC": 0.0,
+      "PID_Tuned": 0.0
+    },
+    "Echem_LiIon_FastCharge": {
+      "BW_PLE_MPC_TWIN_PRISM": 3.3634991381982484,
+      "Abl_NoConformalBarrier_MPC": 0.0,
+      "Abl_NoPhysicsAnchor_MPC": 5.366551599952496,
+      "Direct_GPR_MPC": 0.0,
+      "Direct_CatBoost_MPC": 0.0,
+      "Direct_MLP_MPC": 0.0,
+      "Coarse_Physics_MPC": 0.0,
+      "PID_Tuned": 0.0
+    },
+    "Therm_DataCenter_Chiller": {
+      "BW_PLE_MPC_TWIN_PRISM": 9.402753599389733,
+      "Abl_NoConformalBarrier_MPC": 0.0,
+      "Abl_NoPhysicsAnchor_MPC": 11.772663531627343,
+      "Direct_GPR_MPC": 0.0,
+      "Direct_CatBoost_MPC": 0.0,
+      "Direct_MLP_MPC": 0.0,
+      "Coarse_Physics_MPC": 0.0,
+      "PID_Tuned": 0.0
+    }
+  }
+}

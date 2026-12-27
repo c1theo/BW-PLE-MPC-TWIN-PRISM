@@ -1,0 +1,133 @@
+{
+  "dataset_file": "ple_mpc_twin_12branch_datasets.npz",
+  "dataset_bytes": 120454,
+  "dataset_sha256": "ad18a394ad4593bd073e3de8769c3f5699b7165df8cc785e728b898fbac33774",
+  "n_branches": 12,
+  "n_train_per_branch": 48,
+  "n_cal_per_branch": 36,
+  "n_episodes_per_branch": 10,
+  "t_steps_per_episode": 28,
+  "total_offline_hf_steps": 1008,
+  "branches": {
+    "Struct_ActiveDamper_Duffing": {
+      "branch": "Structural",
+      "unit": "cm",
+      "x_safe": 2.4,
+      "n_train": 48,
+      "n_cal": 36,
+      "n_episodes": 10,
+      "t_steps": 28,
+      "max_conservation_err": 4.470654139216608e-16
+    },
+    "Aero_Turbine_SurgeControl": {
+      "branch": "Aero/CFD",
+      "unit": "bar",
+      "x_safe": 3.4,
+      "n_train": 48,
+      "n_cal": 36,
+      "n_episodes": 10,
+      "t_steps": 28,
+      "max_conservation_err": 9.803457184439548e-14
+    },
+    "Chem_CSTR_RunawayControl": {
+      "branch": "Chemical",
+      "unit": "K",
+      "x_safe": 68.0,
+      "n_train": 48,
+      "n_cal": 36,
+      "n_episodes": 10,
+      "t_steps": 28,
+      "max_conservation_err": 1.1518052987825476e-16
+    },
+    "EM_MagLev_GapControl": {
+      "branch": "Electromagnetics",
+      "unit": "mm",
+      "x_safe": 2.35,
+      "n_train": 48,
+      "n_cal": 36,
+      "n_episodes": 10,
+      "t_steps": 28,
+      "max_conservation_err": 5.041487099180123e-14
+    },
+    "Nuclear_PointKinetics_Power": {
+      "branch": "Nuclear/Plasma",
+      "unit": "P/P0",
+      "x_safe": 2.45,
+      "n_train": 48,
+      "n_cal": 36,
+      "n_episodes": 10,
+      "t_steps": 28,
+      "max_conservation_err": 7.01503453894937e-14
+    },
+    "Space_Entry_HeatFluxControl": {
+      "branch": "Aerospace/Space",
+      "unit": "hK",
+      "x_safe": 7.6,
+      "n_train": 48,
+      "n_cal": 36,
+      "n_episodes": 10,
+      "t_steps": 28,
+      "max_conservation_err": 8.048991188220826e-14
+    },
+    "Geo_Reservoir_PorePressure": {
+      "branch": "Geoseismic",
+      "unit": "MPa",
+      "x_safe": 6.4,
+      "n_train": 48,
+      "n_cal": 36,
+      "n_episodes": 10,
+      "t_steps": 28,
+      "max_conservation_err": 1.1307304413021454e-16
+    },
+    "Robo_PMSM_ThermalTorque": {
+      "branch": "Robotics/Mechatr",
+      "unit": "C",
+      "x_safe": 82.0,
+      "n_train": 48,
+      "n_cal": 36,
+      "n_episodes": 10,
+      "t_steps": 28,
+      "max_conservation_err": 5.4468712542200444e-14
+    },
+    "Mat_Furnace_CreepStress": {
+      "branch": "Materials/Fract",
+      "unit": "hMPa",
+      "x_safe": 3.3,
+      "n_train": 48,
+      "n_cal": 36,
+      "n_episodes": 10,
+      "t_steps": 28,
+      "max_conservation_err": 1.1550849872570028e-16
+    },
+    "AcoustOpt_LaserCavity_Lock": {
+      "branch": "Acoustics/Optics",
+      "unit": "GHz",
+      "x_safe": 4.2,
+      "n_train": 48,
+      "n_cal": 36,
+      "n_episodes": 10,
+      "t_steps": 28,
+      "max_conservation_err": 1.1972541293819363e-16
+    },
+    "Echem_LiIon_FastCharge": {
+      "branch": "Electrochem/Bio",
+      "unit": "mV",
+      "x_safe": 115.0,
+      "n_train": 48,
+      "n_cal": 36,
+      "n_episodes": 10,
+      "t_steps": 28,
+      "max_conservation_err": 9.902533137686215e-14
+    },
+    "Therm_DataCenter_Chiller": {
+      "branch": "Thermal/Energy",
+      "unit": "C",
+      "x_safe": 72.0,
+      "n_train": 48,
+      "n_cal": 36,
+      "n_episodes": 10,
+      "t_steps": 28,
+      "max_conservation_err": 9.740585619378897e-14
+    }
+  }
+}
